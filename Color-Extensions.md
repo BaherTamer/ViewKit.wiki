@@ -5,7 +5,7 @@
 public var asUIColor: UIColor
 ```
 
-**Example:**
+**Examples:**
 ``` swift
 let uiColor = Color.red.asUIColor
 ```
@@ -19,7 +19,7 @@ let uiColor = Color.red.asUIColor
 public init(hex: String)
 ```
 
-**Example:**
+**Examples:**
 ``` swift
 let color1 = Color(hex: "#FF5733")   // RGB (24-bit)
 let color2 = Color(hex: "#FFF")      // RGB (12-bit)
