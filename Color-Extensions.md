@@ -10,7 +10,11 @@ public var asUIColor: UIColor
 let uiColor = Color.red.asUIColor
 ```
 
+<br/>
+
 ***
+
+<br/>
 
 ## Hexadecimal Color
 > Initializes a `Color` from a hexadecimal `String`.
@@ -26,4 +30,8 @@ let color2 = Color(hex: "#FFF")      // RGB (12-bit)
 let color3 = Color(hex: "#80FF5733") // ARGB (32-bit)
 ```
 
+<br/>
+
 ***
+
+<br/>
