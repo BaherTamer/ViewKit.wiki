@@ -4,7 +4,7 @@
 This failable initializer attempts to create an `Image` instance using a Base64-encoded string representation of image data.
 
 **Parameters**
-- base64String: A `String` containing the Base64-encoded representation of the image data.
+- `base64String`: A `String` containing the Base64-encoded representation of the image data.
 
 ``` swift
 public init?(base64String: String)
