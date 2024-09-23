@@ -48,7 +48,7 @@ public func circleBorder<Style: ShapeStyle>(
 ) -> some View
 ```
 
-**Examples:**
+**Example**
 ``` swift
 struct ContentView: View {
     var body: some View {
@@ -83,7 +83,7 @@ public func roundedBorder<Style: ShapeStyle>(
 ) -> some View
 ```
 
-**Examples:**
+**Example**
 ``` swift
 struct ContentView: View {
     var body: some View {
