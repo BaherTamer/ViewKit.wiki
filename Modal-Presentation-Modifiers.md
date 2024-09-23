@@ -193,6 +193,13 @@ struct ContentView: View {
 ## WebSheet
 > Presents a sheet containing a web view that displays the specified URL.
 
+This function allows you to present a web view in a sheet, enabling users to view web content directly within your app.
+
+**Parameters**
+- `isPresented`: A `Binding` to `Bool` that determines whether the web sheet is currently presented.
+- `urlString`: A `String` representing the URL to be loaded in the web view.
+- `navigationTitle`: An optional `String` for the navigation bar title. If not provided, the navigation bar title will be hidden.
+
 ``` swift
 public func webSheet(
     isPresented: Binding<Bool>,
