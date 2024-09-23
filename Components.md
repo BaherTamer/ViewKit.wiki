@@ -199,6 +199,8 @@ InputField(
 
 <br/>
 
+Creates a `InputField` with a localized placeholder.
+
 **Parameters**
 - text: A binding to the text input, which updates the field’s content.
 - isSecure: A binding to a `Bool` value that indicates whether the field is a secure text field. Default is `false`
