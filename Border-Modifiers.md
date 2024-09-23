@@ -5,7 +5,7 @@
 public func capsuleBorder<Style: ShapeStyle>(
     style: Style,
     lineWidth: CGFloat = 1
-)
+) -> some View
 ```
 
 **Examples:**
@@ -28,7 +28,7 @@ Text("Hello, World!")
 public func circleBorder<Style: ShapeStyle>(
     style: Style,
     lineWidth: CGFloat = 1
-)
+) -> some View
 ```
 
 **Examples:**
@@ -52,7 +52,7 @@ public func roundedBorder<Style: ShapeStyle>(
     radius: CGFloat
     style: Style,
     lineWidth: CGFloat = 1
-)
+) -> some View
 ```
 
 **Examples:**
