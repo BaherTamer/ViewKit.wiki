@@ -5,7 +5,7 @@
 public init(urlString: String)
 ```
 
-**Examples**
+**Example**
 ``` swift
 NavigationView {
     WebView(urlString: "https://www.example.com")
@@ -37,7 +37,7 @@ public init(
 )
 ```
 
-**Examples**
+**Example**
 ``` swift
 HighlightedText(
     "Hello, ^world^! Welcome to ^ViewKit^.",
@@ -59,6 +59,10 @@ HighlightedText(
 
 **`Tip`** Placeholder image can be configured using `ViewKitConfig.shared.placeholderImage`.
 
+**Parameters**
+- `urlString`: An optional `String` representing the URL of the image to be loaded.
+- `contentMode`: The `ContentMode` that defines how the image is scaled and positioned within it's frame.
+
 ``` swift
 public init(
     urlString: String?,
@@ -66,7 +70,7 @@ public init(
 )
 ```
 
-**Examples**
+**Example**
 ``` swift
 CachedAsyncImage(urlString: "https://www.example.com/image.png", contentMode: .fit)
     .frame(maxWidth: 400, maxHeight: 250)
