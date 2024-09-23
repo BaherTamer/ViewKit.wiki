@@ -1,6 +1,12 @@
 ## Bottom Popup
 > Displays a bottom popup view that can be presented and dismissed based on a binding state.
 
+This function enables you to present a customizable bottom popup that appears over the existing content. The popup can be dismissed by dragging it downwards.
+
+Parameters:
+- `isPresented`: A `Binding` to `Bool` that determines whether the bottom popup is currently presented.
+- `popupContent`: A closure that returns a `@ViewBuilder SwiftUI` view representing the content of the popup.
+
 ``` swift
 public func bottomPopup<PopupContent: View>(
     isPresented: Binding<Bool>,
@@ -32,6 +38,14 @@ struct ContentView: View {
 
 ## Date Picker
 > Presents a date picker in a bottom popup, allowing users to select a date.
+
+This function enables the display of a customizable date picker within a bottom popup. It allows for selection of a date and optionally disables future dates and shows a button to select today’s date.
+
+Parameters:
+- `isPresented`: A binding to a Boolean value that determines whether to present the date picker.
+- `date`: A binding for the selected date.
+- `disableFutureDates`: A `Bool` indicating whether future dates should be disabled in the picker. Default is `false`.
+- `showsTodayButton`: A `Bool` indicating whether to show a button that sets the date to today. Default is `true`.
 
 ``` swift
 public func datePicker(
@@ -75,6 +89,17 @@ struct ContentView: View {
 
 ## Picker
 > Presents a picker view in a bottom popup, allowing users to select an item from a collection.
+
+This function displays a custom picker within a bottom popup when the specified binding is `true`.
+
+**`Important`**: Ensure that the items in the collection conform to Hashable, as this is required for proper identification and selection. If no item is selected when the picker appears, the first item in the collection will be automatically selected.
+
+**Parameters**
+- `isPresented`: A binding to a `Boolean` value that determines whether to present the picker.
+- `data`: A  collection containing `Hashable` elements to display in the picker.
+- `selection`: A binding to the selected element in the picker.
+- `id`: A key path to uniquely identify each element in the collection.
+- `title`: A key path to the title (or displayed string) for each element.
 
 ``` swift 
 public func picker<Collection: RandomAccessCollection, Id: Hashable, Title: Hashable>(
@@ -126,7 +151,13 @@ struct ContentView: View {
 <br/>
 
 ## Image Picker
-> Presents an image picker for selecting an image from the photo library..
+> Presents an image picker for selecting an image from the photo library.
+
+This function support choosing only one image. Also, it adapts to the iOS version, using `SwiftUI` native photo picker for iOS 16 and above, while falling back to a standard `PHPickerViewController` for earlier versions.
+
+**Parameters**
+- `isPresented`: A binding to a `Bool` value that determines whether to present the image picker.
+- `image`: A binding to an optional `UIImage` where the selected image will be stored.
 
 ``` swift
 public func imagePicker(
