@@ -1,15 +1,14 @@
-## Welcome to the ViewKit wiki!
-Here you'll find documentation, examples, and usage instructions for each component, ensuring you can integrate them smoothly into your projects.
+Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage instructions for each component, ensuring you can integrate them smoothly into your projects.
 
-## Table on Contents
+# Table on Contents
 
-### Extensions
-#### Color
+## Extensions
+### Color
 
-#### Image
+### Image
 
-#### View
+### View
 
-### Modifiers
+## Modifiers
 
-### Components
+## Components
