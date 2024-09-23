@@ -19,11 +19,11 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [Rounded Border](https://github.com/BaherTamer/ViewKit/wiki/Border-Modifiers#rounded-border)
 
 **Modal Presentation Modifiers**
-* [Date Picker]()
-* [Data Picker]()
-* [Image Picker]()
-* [Bottom Popup]()
-* [Web Sheet]()
+* [Bottom Popup](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#bottom-popup)
+* [Date Picker](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#date-picker)
+* [Picker](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#picker)
+* [Image Picker](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#image-picker)
+* [Web Sheet](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#websheet)
 
 **Masks & Clipping Modifiers**
 * [Rounded Corners](https://github.com/BaherTamer/ViewKit/wiki/Masks-&-Clipping#rounded-corners)
