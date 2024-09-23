@@ -10,7 +10,7 @@ This failable initializer attempts to create an `Image` instance using a Base64-
 public init?(base64String: String)
 ```
 
-**Examples:**
+**Example**
 ``` swift 
 let base64String = "iVBORw0KGgoAAAANSUhEUgAAAOEAA..."
 
