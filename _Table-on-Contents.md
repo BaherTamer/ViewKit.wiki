@@ -6,4 +6,5 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [As UIColor](https://github.com/BaherTamer/ViewKit/wiki/Color-Extensions#as-uicolor)
 * [Hexadecimal Color](https://github.com/BaherTamer/ViewKit/wiki/Color-Extensions#hexadecimal-color)
 
-***
+**Image Extensions**
+* [Base64 Image](https://github.com/BaherTamer/ViewKit/wiki/Image-Extensions#base64-image)
