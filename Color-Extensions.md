@@ -5,7 +5,7 @@
 public var asUIColor: UIColor
 ```
 
-**Examples:**
+**Example**
 ``` swift
 let uiColor = Color.red.asUIColor
 ```
@@ -33,7 +33,7 @@ This initializer allows you to create a `Color` instance using a hexadecimal str
 public init(hex: String)
 ```
 
-**Examples:**
+**Example**
 ``` swift
 let color1 = Color(hex: "#FF5733")   // RGB (24-bit)
 let color2 = Color(hex: "#FFF")      // RGB (12-bit)
