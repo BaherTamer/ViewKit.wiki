@@ -25,8 +25,8 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [Bottom Popup]()
 * [Web Sheet]()
 
-**Other Modifiers**
-* [Rounded Corners]()
+** Masks & Clipping Modifiers**
+* [Rounded Corners](https://github.com/BaherTamer/ViewKit/wiki/Masks-&-Clipping#rounded-corners)
 
 
 
