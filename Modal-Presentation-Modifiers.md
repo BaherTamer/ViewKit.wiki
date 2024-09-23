@@ -3,7 +3,7 @@
 
 This function enables you to present a customizable bottom popup that appears over the existing content. The popup can be dismissed by dragging it downwards.
 
-Parameters:
+**Parameters**
 - `isPresented`: A `Binding` to `Bool` that determines whether the bottom popup is currently presented.
 - `popupContent`: A closure that returns a `@ViewBuilder SwiftUI` view representing the content of the popup.
 
@@ -14,7 +14,7 @@ public func bottomPopup<PopupContent: View>(
 ) -> some View {
 ```
 
-**Examples**
+**Example**
 ``` swift
 struct ContentView: View {
     @State private var isPopupPresented = false
@@ -41,7 +41,7 @@ struct ContentView: View {
 
 This function enables the display of a customizable date picker within a bottom popup. It allows for selection of a date and optionally disables future dates and shows a button to select today’s date.
 
-Parameters:
+**Parameters**
 - `isPresented`: A binding to a Boolean value that determines whether to present the date picker.
 - `date`: A binding for the selected date.
 - `disableFutureDates`: A `Bool` indicating whether future dates should be disabled in the picker. Default is `false`.
@@ -56,7 +56,7 @@ public func datePicker(
 ) -> some View
 ```
 
-**Examples**
+**Example**
 ``` swift
 struct ContentView: View {
     @State private var isDatePickerPresented = false
@@ -227,7 +227,11 @@ struct ContentView: View {
 }
 ```
 
+<br/>
 
+***
+
+<br/>
 
 
 
