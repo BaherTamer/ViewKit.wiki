@@ -14,9 +14,9 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 # Modifiers
 
 **Border Modifiers**
-* [Capsule Border]()
-* [Circle Border]()
-* [Rounded Border]()
+* [Capsule Border](https://github.com/BaherTamer/ViewKit/wiki/Border-Modifiers#capsule-border)
+* [Circle Border](https://github.com/BaherTamer/ViewKit/wiki/Border-Modifiers#circle-border)
+* [Rounded Border](https://github.com/BaherTamer/ViewKit/wiki/Border-Modifiers#rounded-border)
 
 **Modal Presentation Modifiers**
 * [Date Picker]()
