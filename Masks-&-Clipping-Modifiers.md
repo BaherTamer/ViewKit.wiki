@@ -1,4 +1,4 @@
-# Rounded Corners
+## Rounded Corners
 > Rounds specified corners of a view with a given radius.
 
 ``` swift
