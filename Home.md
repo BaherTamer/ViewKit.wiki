@@ -24,6 +24,7 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [Picker](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#picker)
 * [Image Picker](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#image-picker)
 * [Web Sheet](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#websheet)
+* [Share Sheet](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#sharesheet)
 
 **Masks & Clipping Modifiers**
 * [Rounded Corners](https://github.com/BaherTamer/ViewKit/wiki/Masks-&-Clipping#rounded-corners)
