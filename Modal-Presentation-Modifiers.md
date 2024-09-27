@@ -233,9 +233,43 @@ struct ContentView: View {
 
 <br/>
 
+## ShareSheet
+> Presents a share sheet for sharing items.
 
+**Parameters**
+- `isPresented`: A binding to a `Bool` value that determines whether the share sheet is currently presented.
+- `items`: This can contain any type of objects conforming to the `UIActivityItemSource` protocol or types supported by the share sheet.
 
+``` swift
+public func shareSheet(
+    isPresented: Binding<Bool>,
+    items: [Any]
+) -> some View
+```
 
+**Example**
+``` swift
+struct ContentView: View {
+    @State private var isPresented = false
+    private let shareText = "This is a sharable text from ViewKit!"
+
+    var body: some View {
+        Button("Share") {
+            isPresented.toggle()
+        }
+        .shareSheet(
+            isPresented: $isPresented,
+            items: [shareText]
+        )
+    }
+}
+```
+
+<br/>
+
+***
+
+<br/>
 
 
 
