@@ -38,6 +38,8 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [Cached Async Image](https://github.com/BaherTamer/ViewKit/wiki/Components#cached-async-image)
 * [Carousel](https://github.com/BaherTamer/ViewKit/wiki/Components#carousel)
 * [Input Field](https://github.com/BaherTamer/ViewKit/wiki/Components#input-field)
+* [OTP Fields](https://github.com/BaherTamer/ViewKit/wiki/Components#otp-fields)
+* [Collapsable Group](https://github.com/BaherTamer/ViewKit/wiki/Components#collapsable-group)
 
 
 
