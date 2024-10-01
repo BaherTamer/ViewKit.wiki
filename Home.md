@@ -27,7 +27,7 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [Share Sheet](https://github.com/BaherTamer/ViewKit/wiki/Modal-Presentation-Modifiers#sharesheet)
 
 **Masks & Clipping Modifiers**
-* [Rounded Corners](https://github.com/BaherTamer/ViewKit/wiki/Masks-&-Clipping#rounded-corners)
+* [Rounded Corners](https://github.com/BaherTamer/ViewKit/wiki/Masks-&-Clipping-Modifiers#rounded-corners)
 
 
 
