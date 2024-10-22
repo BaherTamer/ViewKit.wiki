@@ -13,6 +13,9 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 
 # Modifiers
 
+**Appearance Modifiers**
+* [Hide View](https://github.com/BaherTamer/ViewKit/wiki/Appearance-Modifiers#hide-view)
+
 **Border Modifiers**
 * [Capsule Border](https://github.com/BaherTamer/ViewKit/wiki/Border-Modifiers#capsule-border)
 * [Circle Border](https://github.com/BaherTamer/ViewKit/wiki/Border-Modifiers#circle-border)
