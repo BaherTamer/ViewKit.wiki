@@ -43,6 +43,7 @@ Welcome to the ViewKit wiki! Here you'll find documentation, examples, and usage
 * [Input Field](https://github.com/BaherTamer/ViewKit/wiki/Components#input-field)
 * [OTP Fields](https://github.com/BaherTamer/ViewKit/wiki/Components#otp-fields)
 * [Collapsable Group](https://github.com/BaherTamer/ViewKit/wiki/Components#collapsable-group)
+* [Dashed Line](https://github.com/BaherTamer/ViewKit/wiki/Components#dashed-line)
 
 
 
