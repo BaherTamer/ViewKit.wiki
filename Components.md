@@ -28,12 +28,14 @@ The `HighlightedText` struct is designed to facilitate the display of text with 
   highlighted must be wrapped in caret (`^`) within the localized string.
 - `color`: The color to use for the regular text.
 - `highlightedColor`: The color to use for the highlighted text segments.
+- isHighlightedBold: A boolean indicating whether the highlighted text should be bold.
 
 ``` swift
 public init(
     _ text: String.LocalizationValue,
     color: Color,
-    highlightedColor: Color
+    highlightedColor: Color,
+    isHighlightedBold: Bool = false
 )
 ```
 
@@ -175,7 +177,7 @@ Creates a `InputField` with a non localized placeholder.
 - `placeholder`: An optional `String` that serves as a placeholder for the text field.
 - `validator`: An optional ``ValidationType`` to be used for input validation.
 - `onChangeValidation`: A closure that is called with an optional ``ValidationError`` when the text changes.
-- `onEndValidation`: A closure that is called with an optional ``ValidationError`` when the user ends editing the field.
+- `onEndValidation`: A closure that is called with an optional ``ValidationError`` when the user stops typing.
 
 ``` swift
 public init(
@@ -343,7 +345,56 @@ struct ContentView: View {
 
 <br/>
 
+## Dashed Line
+> Draws a dashed line that can be either horizontal or vertical, and it's appearance can be customized with various parameters such as color, line width, and dash length.
 
+**Parameters**
+- `color`: The color of the dashed line.
+- `lineWidth`: The width of the line. The default value is `1`.
+- `dash`: The length of each dash segment in the line. The default value `10`.
+- `direction`: The direction of the line, either `.horizontal` or `.vertical`. The default value is `.horizontal`.
+
+``` swift
+public init(
+    color: Color,
+    lineWidth: CGFloat = 1,
+    dash: CGFloat = 10,
+    direction: LineDirection = .horizontal
+)
+```
+
+**Example**
+``` swift
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            // Horizontal dashed line
+            DashedLine(
+                color: .gray,
+                lineWidth: 2,
+                dash: 5,
+                direction: .horizontal
+            )
+            .frame(height: 1)
+
+            // Vertical dashed line
+            DashedLine(
+                color: .blue,
+                lineWidth: 2,
+                dash: 8,
+                direction: .vertical
+            )
+            .frame(width: 1, height: 100)
+        }
+    }
+}
+```
+
+<br/>
+
+***
+
+<br/>
 
 
 
