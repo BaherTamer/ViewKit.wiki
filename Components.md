@@ -28,7 +28,7 @@ The `HighlightedText` struct is designed to facilitate the display of text with 
   highlighted must be wrapped in caret (`^`) within the localized string.
 - `color`: The color to use for the regular text.
 - `highlightedColor`: The color to use for the highlighted text segments.
-- isHighlightedBold: A boolean indicating whether the highlighted text should be bold.
+- `isHighlightedBold`: A boolean indicating whether the highlighted text should be bold.
 
 ``` swift
 public init(
